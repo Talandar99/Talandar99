@@ -2,7 +2,7 @@
 #### About me:
 - Linux User 🐧 (Gentoo)
 - Learning C and GO
-- Working as QA / Test automation in Autodesk 
+- Working as QA / Test automation
 
 ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Talandar99&theme=github_dark&exclude=JavaScript,C%2B%2B,MATLAB,html) 
 </br>
